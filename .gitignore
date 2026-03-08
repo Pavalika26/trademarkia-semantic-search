@@ -1,0 +1,6 @@
+venv/ 
+data/chroma_db/ 
+data/embeddings_cache.pkl 
+data/cluster_results.pkl 
+__pycache__/ 
+*.pyc 

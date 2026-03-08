@@ -1,0 +1,38 @@
+# ── Core ML & Embeddings ──────────────────────────────────────────────────────
+# sentence-transformers: converts text → dense vector embeddings
+# We use "all-MiniLM-L6-v2" — fast, small (80MB), great for semantic similarity
+sentence-transformers==3.3.1
+
+# scikit-learn: for fuzzy clustering (KMeans + soft assignment trick)
+# Also used for cosine similarity calculations
+scikit-learn==1.6.1
+
+# numpy / scipy: numerical operations on embedding arrays
+numpy==1.26.4
+scipy==1.13.0
+
+# ── Vector Store ──────────────────────────────────────────────────────────────
+# chromadb: lightweight, file-backed vector database — no server needed.
+# Perfect for this task: supports embedding storage + fast ANN (approximate
+# nearest neighbour) search via HNSW index. Alternative was FAISS, but Chroma
+# gives us metadata filtering out of the box which helps in Part 3.
+chromadb==0.6.3
+
+# ── Data & NLP ────────────────────────────────────────────────────────────────
+pandas==2.2.3
+
+# nltk: used only for stopword list during text cleaning
+nltk==3.9.1
+
+# ── API ───────────────────────────────────────────────────────────────────────
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+
+# ── Visualisation (used in clustering analysis notebook-style script) ─────────
+matplotlib==3.10.0
+seaborn==0.13.2
+
+# ── Misc ──────────────────────────────────────────────────────────────────────
+tqdm==4.67.1          # progress bars during embedding
+python-dotenv==1.0.1  # load .env if needed
